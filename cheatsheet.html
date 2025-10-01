@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Cheat Sheet</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>Cheat Sheet de HTML</h1>
+        <p>Una guía rápida de consulta para los elementos HTML más importantes.</p>
+        <p>Hecho por: Alessandro Novelo Diaz</p>
+    </header>
+
+    <main class="accordion-container">
+
+        <details class="card">
+            <summary>Estructura Base y Semántica</summary>
+            <div class="card-content"> 
+                <div class="element">
+                    <h3 class="element-title">&lt;!DOCTYPE html&gt;</h3>
+                    <p>Define que el documento es de tipo HTML5. Es la primera línea, obligatoria.</p>
+                </div>
+                <div class="element">
+                    <h3 class="element-title">&lt;html&gt;</h3>
+                    <p>Es el elemento raíz de la página. Todo el contenido va dentro de esta etiqueta.</p>
+                </div>
+                <div class="element">
+                    <h3 class="element-title">&lt;head&gt;</h3>
+                    <p>Contiene "metadatos" sobre la página: título, enlaces a CSS, scripts, etc. No es visible para el usuario.</p>
+                </div>
+                <div class="element">
+                    <h3 class="element-title">&lt;body&gt;</h3>
+                    <p>Encierra todo el contenido visible de la página web.</p>
+                </div>
+                <div class="element">
+                    <h3 class="element-title">&lt;title&gt;</h3>
+                    <p>Define el título que se muestra en la pestaña del navegador.</p>
+                    <pre><code>&lt;<span class="tag">head</span>&gt;
+    &lt;<span class="tag">title</span>&gt;Mi Increíble Página&lt;/<span class="tag">title</span>&gt;
+&lt;/<span class="tag">head</span>&gt;</code></pre>
+                </div>
+                 <div class="element">
+                    <h3 class="element-title">&lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;aside&gt;, &lt;footer&gt;</h3>
+                    <p>Etiquetas semánticas que estructuran el contenido. Ayudan a la accesibilidad y al SEO.</p>
+                    <ul>
+                        <li><b>&lt;header&gt;:</b> Cabecera del sitio o de una sección (logo, título principal).</li>
+                        <li><b>&lt;nav&gt;:</b> Contiene los enlaces de navegación principales.</li>
+                        <li><b>&lt;main&gt;:</b> Define el contenido principal y único de la página.</li>
+                        <li><b>&lt;aside&gt;:</b> Contenido secundario o relacionado (barra lateral, anuncios).</li>
+                        <li><b>&lt;footer&gt;:</b> Pie de página (copyright, enlaces de contacto, etc.).</li>
+                    </ul>
+                </div>
+            </div> 
+        </details>
+
+        <details class="card">
+            <summary>Texto y Contenedores</summary>
+            <div class="card-content"> 
+                <div class="element">
+                    <h3 class="element-title">&lt;h1&gt; - &lt;h6&gt;</h3>
+                    <p>Definen encabezados o títulos. <b>&lt;h1&gt;</b> es el más importante y <b>&lt;h6&gt;</b> el menos importante.</p>
+                </div>
+                <div class="element">
+                    <h3 class="element-title">&lt;p&gt;</h3>
+                    <p>Define un párrafo de texto.</p>
+                </div>
+                <div class="element">
+                    <h3 class="element-title">&lt;div&gt;</h3>
+                    <p>Contenedor de bloque genérico. Se usa para agrupar otros elementos y aplicarles estilos con CSS o manipularlos con JavaScript. Ocupa todo el ancho disponible.</p>
+                </div>
+                <div class="element">
+                    <h3 class="element-title">&lt;span&gt;</h3>
+                    <p>Contenedor de línea genérico. Se usa para aplicar estilos a una pequeña parte de texto dentro de otro elemento, sin romper el flujo.</p>
+                     <pre><code>&lt;<span class="tag">p</span>&gt;Este texto es normal, pero &lt;<span class="tag">span</span> <span class="attribute">style</span>=<span class="value">"color: #569cd6;"</span>&gt;esto es especial&lt;/<span class="tag">span</span>&gt;.&lt;/<span class="tag">p</span>&gt;</code></pre>
+                </div>
+                <div class="element">
+                    <h3 class="element-title">&lt;a&gt;</h3>
+                    <p>Crea un hipervínculo (link). El atributo <b>href</b> especifica la URL de destino.</p>
+                    <pre><code>&lt;<span class="tag">a</span> <span class="attribute">href</span>=<span class="value">"https://www.google.com"</span>&gt;Ir a Google&lt;/<span class="tag">a</span>&gt;</code></pre>
+                </div>
+            </div> 
+        </details>
+
+        <details class="card">
+            <summary>Listas</summary>
+            <div class="card-content"> 
+                <div class="element">
+                    <h3 class="element-title">&lt;ul&gt; y &lt;li&gt;</h3>
+                    <p>Crean una lista no ordenada (<b>u</b>nordered <b>l</b>ist). Cada elemento se define con <b>&lt;li&gt;</b> (<b>l</b>ist <b>i</b>tem).</p>
+                    <pre><code>&lt;<span class="tag">ul</span>&gt;
+    &lt;<span class="tag">li</span>&gt;Café&lt;/<span class="tag">li</span>&gt;
+    &lt;<span class="tag">li</span>&gt;Leche&lt;/<span class="tag">li</span>&gt;
+&lt;/<span class="tag">ul</span>&gt;</code></pre>
+                </div>
+                <div class="element">
+                    <h3 class="element-title">&lt;ol&gt; y &lt;li&gt;</h3>
+                    <p>Crean una lista ordenada (<b>o</b>rdered <b>l</b>ist). Los elementos se numeran automáticamente.</p>
+                    <pre><code>&lt;<span class="tag">ol</span>&gt;
+    &lt;<span class="tag">li</span>&gt;Paso 1&lt;/<span class="tag">li</span>&gt;
+    &lt;<span class="tag">li</span>&gt;Paso 2&lt;/<span class="tag">li</span>&gt;
+&lt;/<span class="tag">ol</span>&gt;</code></pre>
+                </div>
+                 <div class="element">
+                    <h3 class="element-title">&lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt;</h3>
+                    <p>Crea una lista de descripción (<b>d</b>escription <b>l</b>ist). <b>&lt;dt&gt;</b> es el término a definir y <b>&lt;dd&gt;</b> es la descripción.</p>
+                    <pre><code>&lt;<span class="tag">dl</span>&gt;
+    &lt;<span class="tag">dt</span>&gt;HTML&lt;/<span class="tag">dt</span>&gt;
+    &lt;<span class="tag">dd</span>&gt;Lenguaje de marcado para la web.&lt;/<span class="tag">dd</span>&gt;
+&lt;/<span class="tag">dl</span>&gt;</code></pre>
+                </div>
+            </div> 
+        </details>
+
+        <details class="card">
+            <summary>Tablas</summary>
+            <div class="card-content"> 
+                <p>Se usan para mostrar datos tabulares.</p> 
+                <div class="element">
+                    <ul> 
+                        <li><b>&lt;table&gt;</b>: Contenedor principal de la tabla.</li>
+                        <li><b>&lt;thead&gt;</b>: Agrupa el contenido de la cabecera.</li>
+                        <li><b>&lt;tbody&gt;</b>: Agrupa el contenido del cuerpo.</li>
+                        <li><b>&lt;tfoot&gt;</b>: Agrupa el contenido del pie de tabla.</li>
+                        <li><b>&lt;tr&gt;</b>: Define una fila (<b>t</b>able <b>r</b>ow).</li>
+                        <li><b>&lt;th&gt;</b>: Define una celda de encabezado (<b>t</b>able <b>h</b>eader).</li>
+                        <li><b>&lt;td&gt;</b>: Define una celda de datos (<b>t</b>able <b>d</b>ata).</li>
+                    </ul>
+                    <pre><code>&lt;<span class="tag">table</span>&gt;
+    &lt;<span class="tag">thead</span>&gt;
+        &lt;<span class="tag">tr</span>&gt;
+            &lt;<span class="tag">th</span>&gt;Nombre&lt;/<span class="tag">th</span>&gt;
+            &lt;<span class="tag">th</span>&gt;Edad&lt;/<span class="tag">th</span>&gt;
+        &lt;/<span class="tag">tr</span>&gt;
+    &lt;/<span class="tag">thead</span>&gt;
+    &lt;<span class="tag">tbody</span>&gt;
+        &lt;<span class="tag">tr</span>&gt;
+            &lt;<span class="tag">td</span>&gt;Ana&lt;/<span class="tag">td</span>&gt;
+            &lt;<span class="tag">td</span>&gt;28&lt;/<span class="tag">td</span>&gt;
+        &lt;/<span class="tag">tr</span>&gt;
+    &lt;/<span class="tag">tbody</span>&gt;
+&lt;/<span class="tag">table</span>&gt;</code></pre>
+                </div>
+            </div> 
+        </details>
+
+        <details class="card">
+            <summary>Multimedia</summary>
+            <div class="card-content"> 
+                <div class="element">
+                    <h3 class="element-title">&lt;img&gt;</h3>
+                    <p>Inserta una imagen. <b>src</b> es la ruta y <b>alt</b> es el texto alternativo (importante para accesibilidad).</p>
+                    <pre><code>&lt;<span class="tag">img</span> <span class="attribute">src</span>=<span class="value">"logo.png"</span> <span class="attribute">alt</span>=<span class="value">"Logo de la empresa"</span>&gt;</code></pre>
+                </div>
+                <div class="element">
+                    <h3 class="element-title">&lt;audio&gt;</h3>
+                    <p>Inserta contenido de audio. El atributo <b>controls</b> muestra los controles de reproducción.</p>
+                    <pre><code>&lt;<span class="tag">audio</span> <span class="attribute">controls</span> <span class="attribute">src</span>=<span class="value">"musica.mp3"</span>&gt;&lt;/<span class="tag">audio</span>&gt;</code></pre>
+                </div>
+                <div class="element">
+                    <h3 class="element-title">&lt;video&gt; y &lt;source&gt;</h3>
+                    <p>Inserta un video. Se puede usar <b>&lt;source&gt;</b> para ofrecer múltiples formatos.</p>
+                    <pre><code>&lt;<span class="tag">video</span> <span class="attribute">controls</span> <span class="attribute">width</span>=<span class="value">"300"</span>&gt;
+    &lt;<span class="tag">source</span> <span class="attribute">src</span>=<span class="value">"pelicula.mp4"</span> <span class="attribute">type</span>=<span class="value">"video/mp4"</span>&gt;
+    Tu navegador no soporta el video.
+&lt;/<span class="tag">video</span>&gt;</code></pre>
+                </div>
+            </div> 
+        </details>
+
+        <details class="card">
+            <summary>Formularios</summary>
+            <div class="card-content"> 
+                 <div class="element">
+                    <ul> 
+                        <li><b>&lt;form&gt;</b>: Contenedor para los controles de un formulario.</li>
+                        <li><b>&lt;label&gt;</b>: Etiqueta de texto para un control de formulario. Mejora la accesibilidad.</li>
+                        <li><b>&lt;input&gt;</b>: El elemento más versátil. El atributo <b>type</b> define su función (text, password, checkbox, radio, submit, etc.).</li>
+                        <li><b>&lt;textarea&gt;</b>: Campo para texto de múltiples líneas.</li>
+                        <li><b>&lt;select&gt;</b>: Crea una lista desplegable.</li>
+                        <li><b>&lt;option&gt;</b>: Define una opción dentro de un <b>&lt;select&gt;</b>.</li>
+                    </ul>
+                    <pre><code>&lt;<span class="tag">form</span>&gt;
+    &lt;<span class="tag">label</span> <span class="attribute">for</span>=<span class="value">"nombre"</span>&gt;Nombre:&lt;/<span class="tag">label</span>&gt;
+    &lt;<span class="tag">input</span> <span class="attribute">type</span>=<span class="value">"text"</span> <span class="attribute">id</span>=<span class="value">"nombre"</span>&gt;
+
+    &lt;<span class="tag">label</span> <span class="attribute">for</span>=<span class="value">"pais"</span>&gt;País:&lt;/<span class="tag">label</span>&gt;
+    &lt;<span class="tag">select</span> <span class="attribute">id</span>=<span class="value">"pais"</span>&gt;
+        &lt;<span class="tag">option</span> <span class="attribute">value</span>=<span class="value">"mx"</span>&gt;México&lt;/<span class="tag">option</span>&gt;
+        &lt;<span class="tag">option</span> <span class="attribute">value</span>=<span class="value">"es"</span>&gt;España&lt;/<span class="tag">option</span>&gt;
+    &lt;/<span class="tag">select</span>&gt;
+
+    &lt;<span class="tag">textarea</span> <span class="attribute">placeholder</span>=<span class="value">"Deja un comentario..."</span>&gt;&lt;/<span class="tag">textarea</span>&gt;
+    
+    &lt;<span class="tag">input</span> <span class="attribute">type</span>=<span class="value">"submit"</span> <span class="attribute">value</span>=<span class="value">"Enviar"</span>&gt;
+&lt;/<span class="tag">form</span>&gt;</code></pre>
+                </div>
+            </div> 
+        </details>
+        
+    </main>
+
+</body>
+</html>
